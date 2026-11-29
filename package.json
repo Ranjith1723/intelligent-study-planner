@@ -2,6 +2,9 @@
   "name": "intelligent-study-planner",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": ">=22.5.0"
+  },
   "description": "Intelligent Study Planner and Progress Analytics Platform",
   "scripts": {
     "dev": "concurrently -n \"API,WEB\" -c \"cyan,magenta\" \"npm run dev:server\" \"npm run dev:client\"",
