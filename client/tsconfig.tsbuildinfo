@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/authscreen.tsx","./src/components/consistencychart.tsx","./src/components/delayedtopicspanel.tsx","./src/components/priorityschedulepanel.tsx","./src/components/subjectsview.tsx","./src/components/syllabusprogresschart.tsx","./src/components/tasksview.tsx"],"version":"5.9.3"}
